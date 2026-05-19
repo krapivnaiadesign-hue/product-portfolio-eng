@@ -55,7 +55,7 @@ const cases = [
     company: "FBS — FinTech / Trading",
     dateRange: "Oct 2024 - Feb 2026",
     title: "Emergency Redesign",
-    description: "Возглавила экстренный редизайн и архитектурный перезапуск iOS-приложения",
+    description: "Led an emergency redesign and architectural restart of the iOS app",
     previewType: "iphone",
     previewAsset: "/assets/cases/emergency-redesign/preview.png",
   },
@@ -65,7 +65,7 @@ const cases = [
     company: "FBS — FinTech / Trading",
     dateRange: "Oct 2024 - Feb 2026",
     title: "Stop Loss / Take profit",
-    description: "Кейс о том, как я перевела график из пассивного отображения риска в место, где риском можно управлять.",
+    description: "A case study about turning the chart from a passive risk display into a place where risk can be managed.",
     previewType: "iphone",
     previewAsset: "/assets/cases/fbs/iphone-preview.png",
   },
@@ -75,7 +75,7 @@ const cases = [
     company: "Kelpie AI Platform — AI / SaaS",
     dateRange: "Aug 2025 - Sep 2025",
     title: "AI-Platform Launch",
-    description: "Запускала MVP с нуля, собирала продуктовую архитектуру, навигацию и дизайн-систему в условиях высокой неопределённости.",
+    description: "Launched an MVP from scratch, shaping product architecture, navigation, and the design system under high uncertainty.",
     previewType: "iphone",
     previewAsset: "/assets/cases/fbs/iphone-preview.png",
   },
@@ -428,7 +428,7 @@ function showImageLightboxMedia() {
   imageLightboxVideo.classList.toggle("hidden", !isVideo);
   imageLightbox.setAttribute(
     "aria-label",
-    isVideo ? "Просмотр видео" : "Просмотр изображения",
+    isVideo ? "Video preview" : "Image preview",
   );
 }
 
@@ -582,7 +582,7 @@ function generateEmergencyLongread() {
         </div>
         <div class="absolute left-[744px] top-[495px] w-[279px] flex flex-col items-start">
           <p class="text-[14px] leading-[18px] font-medium tracking-[0.14px] text-[rgba(179,189,210,0.5)] [font-family:var(--font-case)]">
-            <span>* </span><span class="font-bold italic">Future-концепт</span><span> торгового сценария: прототип более глубокой пересборки продукта, который не вошёл в релиз, но стал ориентиром для части архитектурных решений.</span>
+            <span>* </span><span class="font-bold italic">Future concept</span><span> for the trading scenario: a prototype of a deeper product rebuild that did not make it into release, but became a reference point for part of the architectural decisions.</span>
           </p>
         </div>
         <a
@@ -590,7 +590,7 @@ function generateEmergencyLongread() {
           target="_blank"
           rel="noopener noreferrer"
           class="emergencyPrototypeOpenBtn absolute left-[744px] top-[618px] flex items-center justify-center bg-[rgba(179,189,210,0.1)] px-[12px] py-[6px] text-[16px] leading-[20px] font-normal italic tracking-[-0.16px] text-[#b3bdd2] no-underline [font-family:var(--font-case)]"
-        >Открыть прототип</a>
+        >Open prototype</a>
       </div>
 
       <!-- Longread body -->
@@ -601,25 +601,25 @@ function generateEmergencyLongread() {
           <span class="${LABEL}">Context</span>
           <div class="${BODY} gap-[28px]">
             <p class="${HEADLINE}">
-              Экстренный перезапуск iOS trading app под блокировкой, коротким дедлайном и неопределёнными правилами ревью.
+              An emergency restart of an iOS trading app under a store block, a short deadline, and uncertain review rules.
             </p>
             <div class="flex flex-col gap-[16px]">
               <div class="flex items-center gap-[8px] ${DETAIL_LABEL}">
-                <span class="font-bold">Роль</span>
+                <span class="font-bold">Role</span>
                 <span class="${DETAIL_VALUE}">Product Designer</span>
               </div>
               <div class="flex items-center gap-[8px] ${DETAIL_LABEL}">
-                <span class="font-bold capitalize">Срок</span>
+                <span class="font-bold capitalize">Timeline</span>
                 <span class="${DETAIL_VALUE}">~1.5 months</span>
               </div>
               <div class="flex items-center gap-[8px] ${DETAIL_LABEL}">
-                <span class="font-bold capitalize">Команда</span>
-                <span class="${DETAIL_VALUE}">5 developers, позже пришел 2-ой дизайнер на флоу регистрации</span>
+                <span class="font-bold capitalize">Team</span>
+                <span class="${DETAIL_VALUE}">5 developers; later, a second designer joined for the registration flow</span>
               </div>
             </div>
             <p class="${TEXT}">
-              <span class="${EMPH}">Я использовала вынужденный перезапуск как возможность не только обновить интерфейс, но и улучшить структуру продукта:</span>
-              сохранить ключевые торговые сценарии и заложить основу для дальнейшего развития.
+              <span class="${EMPH}">I used the forced restart as an opportunity not only to refresh the interface, but also to improve the product structure:</span>
+              to preserve the core trading scenarios and lay the groundwork for further development.
             </p>
           </div>
         </div>
@@ -630,20 +630,20 @@ function generateEmergencyLongread() {
             <span class="${LABEL}">Risk</span>
             <div class="${BODY}">
               <p class="${TEXT}">
-                <span>Старое </span><span class="${EMPH}">iOS-приложение уже было заблокировано в сторе </span><span>(просто не досмотрели за требованиями AppStore регуляции). </span>
-                <span class="${EMPH}">С выходом новой iOS 26 компания рисковала потерять всю текущую iOS-аудиторию</span><span> — меньшую, чем Android, но значимую по выручке.</span>
+                <span>The old </span><span class="${EMPH}">iOS app had already been blocked in the store </span><span>(the App Store regulation requirements had simply been missed). </span>
+                <span class="${EMPH}">With the release of the new iOS 26, the company risked losing its entire current iOS audience</span><span> — smaller than Android, but meaningful in revenue.</span>
               </p>
             </div>
           </div>
           <div class="flex flex-col gap-[12px] items-center justify-center py-[32px] w-full">
             <div class="h-[464px] w-[752px] overflow-hidden">
-              <img src="/assets/cases/emergency-redesign/Risk_img.png" alt="Старый интерфейс" class="w-full h-full object-contain block" />
+              <img src="/assets/cases/emergency-redesign/Risk_img.png" alt="Old interface" class="w-full h-full object-contain block" />
             </div>
-            <span class="${CAPTION}">Старый интерфейс</span>
+            <span class="${CAPTION}">Old interface</span>
           </div>
           <div class="${BODY_INSET}">
             <p class="${QUOTE}">
-              <span>Новое приложение должно было быть достаточно другим, </span><span>но при этом не ломать основные торговые сценарии.</span>
+              <span>The new app had to be different enough, </span><span>while still not breaking the core trading scenarios.</span>
             </p>
           </div>
         </div>
@@ -655,21 +655,21 @@ function generateEmergencyLongread() {
             <div class="${BODY} gap-[32px]">
               <div class="flex flex-col gap-[8px]">
                 <span class="${SMALL_LABEL}">Initial ask:</span>
-                <p class="${TEXT}">Слегка изменить вход в продукт, онбординг и стартовые экраны, а торговую логику временно скрыть через feature toggle. → помимо прочего это решение не одобряли юристы компании из-за рисков распознования и повторной блокировки</p>
+                <p class="${TEXT}">Slightly change the product entry, onboarding, and first screens, while temporarily hiding the trading logic behind a feature toggle. -> Among other things, the company lawyers did not approve this solution because of the risk of recognition and another block.</p>
               </div>
               <div class="w-[41px] h-[48px]">
                 <img src="/assets/cases/emergency-redesign/arrow.svg" alt="" class="block w-full h-full" />
               </div>
               <div class="flex flex-col gap-[8px]">
                 <span class="${SMALL_LABEL}">Reframing:</span>
-                <p class="${TEXT}">На этом этапе настояла, что если продукт всё равно приходится пересобирать, нужно использовать этот момент не как временный обход и наделать костылей, а как возможность усилить систему и подойти к этому основательно насколько позволяет время.</p>
+                <p class="${TEXT}">At this stage, I insisted that if the product had to be rebuilt anyway, we should not treat it as a temporary workaround and pile up hacks, but use the moment to strengthen the system and approach it as thoroughly as time allowed.</p>
               </div>
               <div class="w-[339px] h-[64px] rounded-[16px] overflow-hidden">
                 <img src="/assets/cases/emergency-redesign/Gays_img.png" alt="" class="block w-full h-full object-cover" />
               </div>
               <div class="flex flex-col gap-[8px]">
                 <span class="${SMALL_LABEL}">Real problem:</span>
-                <p class="${TEXT}">Продукт <span class="${EMPH}">накопил UX-долг</span> и архитектурно <span class="${EMPH}">не выдерживал масштабирование</span>: перегруженная навигация, разрозненные сущности, скрытые действия и ошибки в торговом сценарии.</p>
+                <p class="${TEXT}">The product had <span class="${EMPH}">accumulated UX debt</span> and architecturally <span class="${EMPH}">could not scale</span>: overloaded navigation, fragmented entities, hidden actions, and errors in the trading scenario.</p>
               </div>
             </div>
           </div>
@@ -678,7 +678,7 @@ function generateEmergencyLongread() {
               <img src="/assets/cases/emergency-redesign/FromMaskingToRebuilding_img.png" alt="" class="w-full h-full object-contain block" />
             </div>
             <div class="flex items-center justify-center px-[24px] w-full">
-              <span class="${CAPTION}">Старый интерфейс</span>
+              <span class="${CAPTION}">Old interface</span>
             </div>
           </div>
         </div>
@@ -689,7 +689,7 @@ function generateEmergencyLongread() {
             <div class="${ROW}">
               <span class="${LABEL}">Decision space</span>
               <div class="${BODY}">
-                <p class="${TEXT}"><span>У меня было </span><span class="${EMPH}">три дня, чтобы построить диапазон решений</span><span>, которые можно защитить и реально собрать в этих условиях.</span></p>
+                <p class="${TEXT}"><span>I had </span><span class="${EMPH}">three days to build a range of solutions</span><span> that could be defended and realistically built under these conditions.</span></p>
               </div>
             </div>
             <div class="flex w-full items-center justify-center px-[192px] py-[32px]">
@@ -700,7 +700,7 @@ function generateEmergencyLongread() {
           </div>
           <div class="flex flex-col gap-[64px] items-start w-full">
             <div class="flex items-center justify-center w-full">
-              <p class="${OPTION_INTRO} w-[411px]">И в итоге на защиту и обсуждение было вынесено три опции:</p>
+              <p class="${OPTION_INTRO} w-[411px]">In the end, three options were brought forward for defense and discussion:</p>
             </div>
             <div class="flex flex-col gap-[32px] items-start w-full">
               <div class="flex gap-[33px] items-start px-[32px] w-full">
@@ -708,8 +708,8 @@ function generateEmergencyLongread() {
                   <div class="flex flex-col gap-[12px] items-center h-[115px] text-center w-full">
                     <span class="${TEXT_MUTED} w-full">1/ Minimal Masking</span>
                     <div class="flex flex-col h-[90px] w-full text-center">
-                      <p class="mb-0 ${OPTION_INTRO}">Косметический редизайн + пару ux фиксов:</p>
-                      <p class="mb-0 ${TEXT}">но прежняя архитектура &gt; риск повторной блокировки</p>
+                      <p class="mb-0 ${OPTION_INTRO}">Cosmetic redesign + a couple of UX fixes:</p>
+                      <p class="mb-0 ${TEXT}">but the old architecture meant a higher risk of being blocked again</p>
                     </div>
                   </div>
                   <div class="w-[312px] h-[675px] shrink-0 overflow-hidden rounded-[24px]">
@@ -721,8 +721,8 @@ function generateEmergencyLongread() {
                   <div class="flex flex-col gap-[12px] items-center h-[115px] text-center w-full">
                     <span class="${TEXT_MUTED} w-full">2/ Full Trade-First Redesign</span>
                     <div class="flex flex-col h-[90px] w-full text-center">
-                      <p class="mb-0 ${OPTION_INTRO}">Полный пересбор торгового сценария:</p>
-                      <p class="mb-0 ${TEXT}">вынесения торговли на первый уровень. Заложение будущего фундамента</p>
+                      <p class="mb-0 ${OPTION_INTRO}">A full rebuild of the trading scenario:</p>
+                      <p class="mb-0 ${TEXT}">bringing trading to the first level and laying the future foundation</p>
                     </div>
                   </div>
                   <div class="w-[312px] h-[675px] shrink-0 overflow-hidden rounded-[24px]">
@@ -734,8 +734,8 @@ function generateEmergencyLongread() {
                   <div class="flex flex-col gap-[12px] items-center h-[115px] text-center w-full">
                     <span class="${TEXT_MUTED} w-full">3/ Structural Adjustment</span>
                     <div class="flex flex-col h-[90px] w-full text-center">
-                      <p class="mb-0 ${OPTION_INTRO}">Объединение Счетов и Позиций + закрытие части UX-долга.</p>
-                      <p class="mb-0 ${TEXT}">Заметное отличие от старой структуры, но собираемое в срок</p>
+                      <p class="mb-0 ${OPTION_INTRO}">Merging Accounts and Positions + closing part of the UX debt.</p>
+                      <p class="mb-0 ${TEXT}">A noticeable departure from the old structure, but still shippable on time</p>
                     </div>
                   </div>
                   <div class="w-[312px] h-[675px] shrink-0 overflow-hidden rounded-[24px]">
@@ -745,7 +745,7 @@ function generateEmergencyLongread() {
                 </div>
               </div>
               <div class="flex items-center justify-center px-[24px] w-full">
-                <span class="${CAPTION}">Первичные прототипы для защиты каждой из идей</span>
+                <span class="${CAPTION}">Early prototypes used to defend each direction</span>
               </div>
             </div>
           </div>
@@ -756,10 +756,10 @@ function generateEmergencyLongread() {
           <div class="${ROW}">
             <span class="${LABEL}">Trade-off &amp; Decision</span>
             <div class="${BODY} gap-[32px]">
-              <p class="${TEXT}">Я представляла направления редизайна перед лидами команд и советом управляющих — около 50 человек.</p>
+              <p class="${TEXT}">I presented the redesign directions to team leads and the board of managers — around 50 people.</p>
               <div class="flex flex-col gap-[8px]">
-                <span class="${SMALL_LABEL}">Цель встречи:</span>
-                <p class="${TEXT}">Согласовать направление, чтобы скорее перейти к реализации.</p>
+                <span class="${SMALL_LABEL}">Meeting goal:</span>
+                <p class="${TEXT}">Align on the direction so we could move into implementation faster.</p>
               </div>
             </div>
           </div>
@@ -767,19 +767,19 @@ function generateEmergencyLongread() {
             <div class="relative h-[450px] w-[786px] shrink-0 overflow-hidden">
               <img src="/assets/cases/emergency-redesign/presentation_img.png" alt="" class="block size-full object-contain" />
             </div>
-            <span class="${CAPTION}">Слайды из презентации на команды</span>
+            <span class="${CAPTION}">Slides from the team presentation</span>
           </div>
           <div class="${BODY_INSET}">
             <div class="${BODY} gap-[8px]">
-              <span class="${SMALL_LABEL}">Финальное решение:</span>
+              <span class="${SMALL_LABEL}">Final decision:</span>
               <div class="${TEXT}">
-                <p class="mb-0">Обединение Счетов + Позиций → в единый раздел</p>
-                <p class="mb-0">Плюс точечное закрытие UX-долга.</p>
+                <p class="mb-0">Merge Accounts + Positions into a single section</p>
+                <p class="mb-0">Plus targeted closure of UX debt.</p>
                 <ol class="pl-[27px] list-decimal mt-[8px]">
-                  <li>Делал продукт заметно другим,</li>
-                  <li>Был реализуем в срок</li>
-                  <li>Не ломал его полностью,</li>
-                  <li>И давал реальную продуктовую пользу.</li>
+                  <li>Made the product noticeably different,</li>
+                  <li>Was feasible within the deadline</li>
+                  <li>Did not break it completely,</li>
+                  <li>And created real product value.</li>
                 </ol>
               </div>
             </div>
@@ -795,18 +795,18 @@ function generateEmergencyLongread() {
             <div class="flex flex-col gap-[32px]">
               <div class="flex flex-col gap-[32px]">
                 <div class="flex flex-col gap-[8px]">
-                  <p class="${BET_TITLE}">1/ Капитал как единая система</p>
-                  <p class="${TEXT}"><span class="${EMPH}">Funds</span> и <span class="${EMPH}">Positions</span> были разорваны, хотя пользователь мыслит их как один контур: "где мои деньги и что с ними происходит".</p>
+                  <p class="${BET_TITLE}">1/ Capital as a unified system</p>
+                  <p class="${TEXT}"><span class="${EMPH}">Funds</span> and <span class="${EMPH}">Positions</span> were split apart, although users think of them as one contour: "where my money is and what is happening to it."</p>
                 </div>
                 <div class="flex flex-col gap-[8px]">
                   <span class="${SMALL_LABEL}">Decision:</span>
-                  <p class="${TEXT}">Объединить <span class="${EMPH}">Funds + Positions</span> в единый раздел</p>
+                  <p class="${TEXT}">Merge <span class="${EMPH}">Funds + Positions</span> into a single section</p>
                 </div>
                 <div class="flex flex-col gap-[8px]">
                   <span class="${SMALL_LABEL}">Impact:</span>
-                  <p class="${TEXT}">Меньше разрывов в модели капитала + место для будущей архитектуры.</p>
+                  <p class="${TEXT}">Fewer breaks in the capital model + room for future architecture.</p>
                 </div>
-                <p class="${EMPH}">Баллов к решению прибавляло то, что такая логика уже была реализована у одно из лидеров рынка.</p>
+                <p class="${EMPH}">The solution gained extra weight because this logic had already been implemented by one of the market leaders.</p>
               </div>
               <div class="w-full overflow-hidden">
                 <img src="/assets/cases/emergency-redesign/FundsPosition_img.png" alt="Capital system" class="block w-full h-auto object-contain" />
@@ -817,22 +817,22 @@ function generateEmergencyLongread() {
             <div class="flex flex-col gap-[32px] pb-[32px]">
               <div class="flex flex-col gap-[32px]">
                 <div class="flex flex-col gap-[8px]">
-                  <p class="${BET_TITLE}">2/ Упрощение взаимодействия с торговлей</p>
-                  <p class="${TEXT}">Trade flow страдал от конфликтующих tap-зон, скрытых категорий и слабой иерархии.</p>
+                  <p class="${BET_TITLE}">2/ Simplifying interaction with trading</p>
+                  <p class="${TEXT}">The trade flow suffered from conflicting tap zones, hidden categories, and weak hierarchy.</p>
                 </div>
                 <div class="flex flex-col gap-[8px]">
                   <span class="${SMALL_LABEL}">Decision:</span>
                   <ul class="pl-[27px] ${TEXT} list-disc">
-                    <li>Переработаны карточки инструментов</li>
-                    <li>Убраны конфликтующие tap-зоны</li>
-                    <li>Категории вынесены в явный паттерн (чипы / табы)</li>
-                    <li>Переработан Виджет Денег</li>
-                    <li>Затронуто взаимодействие с мини-графиком</li>
+                    <li>Reworked instrument cards</li>
+                    <li>Removed conflicting tap zones</li>
+                    <li>Moved categories into an explicit pattern (chips / tabs)</li>
+                    <li>Reworked the Money Widget</li>
+                    <li>Adjusted interaction with the mini chart</li>
                   </ul>
                 </div>
                 <div class="flex flex-col gap-[8px]">
                   <span class="${SMALL_LABEL}">Impact:</span>
-                  <p class="${TEXT}">Я не переизобрела торговлю, а убрала точки путаницы</p>
+                  <p class="${TEXT}">I did not reinvent trading; I removed the points of confusion</p>
                 </div>
               </div>
               <div class="w-full aspect-[1710/1092] overflow-hidden">
@@ -844,16 +844,16 @@ function generateEmergencyLongread() {
             <div class="flex flex-col gap-[56px] pb-[32px]">
               <div class="flex flex-col gap-[32px]">
                 <div class="flex flex-col gap-[8px]">
-                  <p class="${BET_TITLE}">3/ Визуальное обновление</p>
-                  <p class="${TEXT}">UI должен был быстро создать ощущение нового продукта, но не мог стать главным фокусом.</p>
+                  <p class="${BET_TITLE}">3/ Visual refresh</p>
+                  <p class="${TEXT}">The UI had to quickly create the feeling of a new product, but could not become the main focus.</p>
                 </div>
                 <div class="flex flex-col gap-[8px]">
                   <span class="${SMALL_LABEL}">Decision:</span>
-                  <p class="${TEXT}">Минимально достаточная visual system, поддерживающая новую структуру.</p>
+                  <p class="${TEXT}">A minimally sufficient visual system supporting the new structure.</p>
                 </div>
                 <div class="flex flex-col gap-[8px]">
                   <span class="${SMALL_LABEL}">Impact:</span>
-                  <p class="${TEXT}">Сначала система, потом полировка.</p>
+                  <p class="${TEXT}">System first, polish second.</p>
                 </div>
               </div>
               <div class="w-full overflow-hidden">
@@ -869,8 +869,8 @@ function generateEmergencyLongread() {
           <div class="${ROW}">
             <span class="${LABEL}">Execution node</span>
             <div class="${BODY} gap-[32px]">
-              <p class="${TEXT}"><span class="${EMPH}">Дизайн и разработка шли параллельно:</span> решения уходили в разработку частями, архитектура уточнялась по ходу, а перед релизом мы быстро проверили и поправили ключевые паттерны.</p>
-              <p class="${TEXT}">Моя задача была не просто придумать направление, а удержать продукт целым, пока он собирался по частям.</p>
+              <p class="${TEXT}"><span class="${EMPH}">Design and development moved in parallel:</span> decisions went into development in parts, the architecture was refined along the way, and before release we quickly checked and corrected the key patterns.</p>
+              <p class="${TEXT}">My job was not just to come up with a direction, but to keep the product whole while it was being assembled in pieces.</p>
             </div>
           </div>
           <div class="w-[1172px] h-[387px] overflow-hidden">
@@ -884,19 +884,19 @@ function generateEmergencyLongread() {
             <span class="${LABEL}">Outcome</span>
             <div class="${BODY} gap-[32px]">
               <div class="flex flex-col gap-[8px]">
-                <span class="${SMALL_LABEL}">Бизнес</span>
-                <p class="${TEXT}"><span class="${EMPH}">iOS-канал сохранён</span>, приложение выпущено в срок, пользователи не потеряли доступ к продукту.</p>
+                <span class="${SMALL_LABEL}">Business</span>
+                <p class="${TEXT}"><span class="${EMPH}">The iOS channel was preserved</span>, the app was released on time, and users did not lose access to the product.</p>
               </div>
               <div class="w-full aspect-[425/97] overflow-hidden">
                 <img src="/assets/cases/emergency-redesign/business_img.png" alt="" class="block size-full object-cover object-left" />
               </div>
               <div class="flex flex-col gap-[8px]">
-                <span class="${SMALL_LABEL}">Продукт</span>
-                <p class="${TEXT}"><span class="${EMPH}">Архитектура стала более управляемой:</span> навигация, видимость капитала и торговые взаимодействия получили более ясную модель.</p>
+                <span class="${SMALL_LABEL}">Product</span>
+                <p class="${TEXT}"><span class="${EMPH}">The architecture became more manageable:</span> navigation, capital visibility, and trading interactions got a clearer model.</p>
               </div>
               <div class="flex flex-col gap-[8px]">
-                <span class="${SMALL_LABEL}">Система</span>
-                <p class="${TEXT}">Появилась <span class="${EMPH}">база под future-концепт</span> и дальнейшее развитие продукта.</p>
+                <span class="${SMALL_LABEL}">System</span>
+                <p class="${TEXT}">A <span class="${EMPH}">base for the future concept</span> and further product development appeared.</p>
               </div>
               <div class="h-[97px] w-[588px] max-w-full overflow-hidden">
                 <img src="/assets/cases/emergency-redesign/system_img.png" alt="" class="block size-full object-cover object-left" />
@@ -907,22 +907,22 @@ function generateEmergencyLongread() {
             <div class="flex flex-col gap-[8px] w-full max-w-[600px]">
               <span class="${SMALL_LABEL}">P.S.</span>
               <div class="${TEXT}">
-                <p class="mb-0">На этом эта история, конечно, не закончилась.</p>
-                <p class="mb-0">Немного порадовалась и дальше предстояла работа:</p>
+                <p class="mb-0">Of course, the story did not end there.</p>
+                <p class="mb-0">I celebrated for a moment, and then there was more work ahead:</p>
                 <p class="mb-0">&nbsp;</p>
                 <ul class="pl-[27px] list-disc">
-                  <li class="mb-0">По <span class="${EMPH}">быстрым доработкам</span> перед запуском уже на пользователей на основе коридорок и обратной связи от команд</li>
-                  <li class="mb-0"><span class="${EMPH}">Доставка концепции и правил работы</span> с новым интерфейсом <span class="${EMPH}">на других дизайнеров;</span></li>
-                  <li class="mb-0">В перерывах, моления на то, чтобы все таки не раскрыли и не заблочили</li>
-                  <li class="mb-0">Закрывание косяков, которые в спешке конечно же были допущены</li>
-                  <li class="mb-0"><span class="${EMPH}">Доработка Future-концепции, подготовка к уже основательным UX исследованиям</span></li>
-                  <li>Подтягивание старой андроид версии до новой ios</li>
+                  <li class="mb-0"><span class="${EMPH}">Fast refinements</span> before the user launch based on hallway tests and team feedback</li>
+                  <li class="mb-0"><span class="${EMPH}">Handing over the concept and rules</span> of the new interface <span class="${EMPH}">to other designers;</span></li>
+                  <li class="mb-0">In between, praying that we would not be detected and blocked after all</li>
+                  <li class="mb-0">Fixing the mistakes that, of course, slipped in during the rush</li>
+                  <li class="mb-0"><span class="${EMPH}">Refining the future concept and preparing for proper UX research</span></li>
+                  <li>Bringing the old Android version up to the new iOS level</li>
                 </ul>
               </div>
             </div>
           </div>
           <div class="h-[607px] w-[1068px] max-w-full shrink-0 overflow-hidden rounded-[24px]">
-            <img src="/assets/cases/emergency-redesign/outcome_img.png" alt="Slack review и Figma workspace" class="block size-full object-cover rounded-[24px]" />
+            <img src="/assets/cases/emergency-redesign/outcome_img.png" alt="Slack review and Figma workspace" class="block size-full object-cover rounded-[24px]" />
           </div>
         </div>
 
@@ -961,7 +961,7 @@ function generateSLTPLongread() {
           <img src="/assets/cases/sltp/preview-sltp.png" alt="SLTP Preview" class="block h-full w-[81.66%] object-cover" />
         </div>
         <div class="absolute left-[639px] top-[553px] w-[291px] flex flex-col items-start">
-          <p class="text-[14px] leading-[22px] font-medium tracking-[0.14px] text-[rgba(179,189,210,0.5)] [font-family:var(--font-case)]">* SL/TP — механика автоматического закрытия позиции:<br/>Stop Loss ограничивает потери,<br/>Take Profit фиксирует прибыль.</p>
+          <p class="text-[14px] leading-[22px] font-medium tracking-[0.14px] text-[rgba(179,189,210,0.5)] [font-family:var(--font-case)]">* SL/TP is a mechanism for automatically closing a position:<br/>Stop Loss limits losses,<br/>Take Profit locks in profit.</p>
         </div>
       </div>
 
@@ -972,18 +972,18 @@ function generateSLTPLongread() {
         <div class="${ROW}">
           <span class="${LABEL}">Context</span>
           <div class="${BODY} gap-[28px]">
-            <p class="${HEADLINE}">Как перевести график из пассивного отображения в инструмент управления позицией и риском</p>
+            <p class="${HEADLINE}">How to turn the chart from a passive display into a tool for managing a position and risk</p>
             <div class="flex flex-col gap-[16px]">
               <div class="flex items-center gap-[8px] ${DETAIL_LABEL}">
-                <span class="font-bold">Роль</span>
+                <span class="font-bold">Role</span>
                 <span class="${DETAIL_VALUE}">Product Designer</span>
               </div>
               <div class="flex items-center gap-[8px] ${DETAIL_LABEL}">
                 <span class="font-bold capitalize">Figma</span>
-                <a href="https://www.figma.com/design/gzd7rk7vdzarXyDEUDzVGf/SL_TP?node-id=233-70776" target="_blank" rel="noopener noreferrer" class="${DETAIL_VALUE} underline">переход на фигму</a>
+                <a href="https://www.figma.com/design/gzd7rk7vdzarXyDEUDzVGf/SL_TP?node-id=233-70776" target="_blank" rel="noopener noreferrer" class="${DETAIL_VALUE} underline">open Figma</a>
               </div>
               <div class="flex items-center gap-[8px] ${DETAIL_LABEL}">
-                <span class="font-bold capitalize">Процесс</span>
+                <span class="font-bold capitalize">Process</span>
                 <span class="${DETAIL_VALUE}">Research → interaction model → behavior system</span>
               </div>
             </div>
@@ -995,41 +995,41 @@ function generateSLTPLongread() {
           <span class="${LABEL}">Problem</span>
           <div class="${BODY} gap-[32px]">
             <div class="${SMALL_NOTE}">
-              <p class="mb-0">* SL/TP — механика автоматического закрытия позиции:</p>
-              <p class="mb-0">Stop Loss ограничивает потери,</p>
-              <p>Take Profit фиксирует прибыль.</p>
+              <p class="mb-0">* SL/TP is a mechanism for automatically closing a position:</p>
+              <p class="mb-0">Stop Loss limits losses,</p>
+              <p>Take Profit locks in profit.</p>
             </div>
             <div class="${TEXT}">
-              <p class="mb-0"><span>SL/TP в нашем приложении </span><span class="${EMPH}">настраивались вне графика</span><span>, поэтому пользователь:</span></p>
+              <p class="mb-0"><span>In our app, SL/TP </span><span class="${EMPH}">was configured outside the chart</span><span>, so the user:</span></p>
               <ul class="pl-[27px] list-disc mt-[8px]">
-                <li><span class="${EMPH}">не видел уровень</span> в момент действия,</li>
-                <li><span class="${EMPH}">управлял риском через разорванный сценарий</span>,</li>
-                <li><span class="${EMPH}">терял скорость и контроль</span> в активной торговле.</li>
+                <li><span class="${EMPH}">did not see the level</span> at the moment of action,</li>
+                <li><span class="${EMPH}">managed risk through a broken flow</span>,</li>
+                <li><span class="${EMPH}">lost speed and control</span> in active trading.</li>
               </ul>
             </div>
           </div>
         </div>
 
-        <!-- Best practice не было -->
+        <!-- There was no best practice -->
         <div class="flex flex-col items-start w-full">
           <div class="${ROW}">
-            <span class="${LABEL}">Best practice не было</span>
+            <span class="${LABEL}">There was no best practice</span>
             <div class="${BODY} gap-[32px]">
               <div class="${TEXT}">
-                <p class="mb-0">Я пошла исследовать конкурентов, изучить фичу и ее потенциал.</p>
-                <a href="https://www.figma.com/design/gzd7rk7vdzarXyDEUDzVGf/SL_TP?node-id=40000053-132980" target="_blank" rel="noopener noreferrer" class="underline">Figma с ресерчем</a>
+                <p class="mb-0">I went to research competitors, study the feature, and understand its potential.</p>
+                <a href="https://www.figma.com/design/gzd7rk7vdzarXyDEUDzVGf/SL_TP?node-id=40000053-132980" target="_blank" rel="noopener noreferrer" class="underline">Figma with research</a>
               </div>
               <div class="h-[28px] w-[23px]">
                 <img src="/assets/cases/emergency-redesign/arrow.svg" alt="" class="block h-full w-full" />
               </div>
               <div class="flex flex-col gap-[16px]">
-                <p class="${EMPH}">Задача была разобраться</p>
+                <p class="${EMPH}">The task was to understand</p>
                 <ul class="pl-[27px] list-disc ${LIST_MUTED}">
-                  <li>что это за механика</li>
-                  <li><span class="${EMPH}">как SL/TP устроен</span> у конкурентов, <span class="${EMPH}">какие паттерны реально улучшают работу</span>,</li>
-                  <li><span class="${EMPH}">где текущая фича</span> в продукте уже<span class="${EMPH}"> слабая</span>,</li>
-                  <li><span class="${EMPH}">какие расширения</span> вообще бывают у этой механики.</li>
-                  <li><span class="${EMPH}">проверила конкурентные сценарии руками</span>, чтобы оценить не только паттерны, но и <span class="${EMPH}">понять ощущения: скорость, точность, риск ошибки, поведение при нескольких уровнях</span>.</li>
+                  <li>what this mechanic is</li>
+                  <li><span class="${EMPH}">how SL/TP works</span> across competitors, <span class="${EMPH}">which patterns actually improve the experience</span>,</li>
+                  <li><span class="${EMPH}">where the current feature</span> in the product was already<span class="${EMPH}"> weak</span>,</li>
+                  <li><span class="${EMPH}">what extensions</span> this mechanic can have.</li>
+                  <li><span class="${EMPH}">manually tested competitor scenarios</span> to evaluate not only the patterns, but also <span class="${EMPH}">understand the feel: speed, precision, error risk, and behavior with multiple levels</span>.</li>
                 </ul>
               </div>
             </div>
@@ -1039,7 +1039,7 @@ function generateSLTPLongread() {
               <img src="/assets/cases/sltp/risk-img.png" alt="Research" class="w-[939px] h-[424px] object-cover rounded-[24px] shadow-[0px_4px_121.5px_0px_rgba(0,0,0,0.25)] block" />
             </div>
             <div class="flex items-center justify-center px-[24px] w-full">
-              <span class="${CAPTION}">Кусочки ресерча</span>
+              <span class="${CAPTION}">Research fragments</span>
             </div>
           </div>
 
@@ -1047,14 +1047,14 @@ function generateSLTPLongread() {
           <div class="${ROW}">
             <span class="${LABEL}">After research</span>
             <div class="${BODY} gap-[16px]">
-              <p class="${EMPH}">Ключевая сложность была в проектировании логики взаимодействия</p>
+              <p class="${EMPH}">The key complexity was designing the interaction logic</p>
               <ul class="pl-[27px] list-disc ${LIST_MUTED}">
-                <li>скорость vs контроль</li>
-                <li>что происходит напрямую на графике</li>
-                <li>нужны ли доп точки управления</li>
-                <li>как избежать случайных изменений без потери скорости взаимодействия</li>
-                <li>какие действия должны быть мгновенными, а какие — подтверждаемыми</li>
-                <li>и тд</li>
+                <li>speed vs control</li>
+                <li>what happens directly on the chart</li>
+                <li>whether additional control points are needed</li>
+                <li>how to avoid accidental changes without losing interaction speed</li>
+                <li>which actions should be instant, and which should require confirmation</li>
+                <li>and so on</li>
               </ul>
             </div>
           </div>
@@ -1065,7 +1065,7 @@ function generateSLTPLongread() {
           <div class="${ROW}">
             <span class="${LABEL}">4 interaction models.</span>
             <div class="${BODY}">
-              <p class="${TEXT}">Ни один существующий паттерн не решает задачу полностью, поэтому дальше я собирала собственные interaction-модели, комбинируя сильные стороны разных подходов.</p>
+              <p class="${TEXT}">No existing pattern solved the task completely, so I continued by assembling my own interaction models, combining the strengths of different approaches.</p>
             </div>
           </div>
           <div class="flex flex-col gap-[32px] items-center justify-center px-[32px] w-full">
@@ -1073,46 +1073,46 @@ function generateSLTPLongread() {
               <div class="sltp-card flex-1 min-w-0 flex flex-col gap-[16px] h-[740px] items-center justify-center bg-[#121212] rounded-[24px]">
                 <div class="flex flex-col gap-[8px] h-[85px] items-center text-center px-[16px] w-full">
                   <p class="${CARD_TITLE} w-full">Inline-only</p>
-                  <p class="${CARD_DESC} w-full">Управление прямо<br/>на тегах SL/TP.</p>
+                  <p class="${CARD_DESC} w-full">Controls directly<br/>on the SL/TP tags.</p>
                 </div>
                 <div class="h-[549px] w-[253px]">
                   <img src="/assets/cases/sltp/inline-only-img.png" alt="Inline-only" class="w-full h-full object-contain block" />
                 </div>
-                <p class="${CARD_FOOTER} h-[55px] w-[228px]">+ быстро<br/>− перегружает график</p>
+                <p class="${CARD_FOOTER} h-[55px] w-[228px]">+ fast<br/>- overloads the chart</p>
               </div>
               <div class="sltp-card flex-1 min-w-0 flex flex-col gap-[16px] h-[740px] items-center justify-center bg-[#121212] rounded-[24px]">
                 <div class="flex flex-col gap-[8px] h-[85px] items-center text-center px-[16px] w-full">
                   <p class="${CARD_TITLE} w-full">Panel-only</p>
-                  <p class="${CARD_DESC} w-full">Все инструменты в панели управления, отдельно от графика.</p>
+                  <p class="${CARD_DESC} w-full">All tools in the control panel, separate from the chart.</p>
                 </div>
                 <div class="h-[549px] w-[253px]">
                   <img src="/assets/cases/sltp/panel-only-img.png" alt="Panel-only" class="w-full h-full object-contain block" />
                 </div>
-                <p class="${CARD_FOOTER} h-[55px] w-[228px]">+ чисто<br/>− действие отрывается от уровня</p>
+                <p class="${CARD_FOOTER} h-[55px] w-[228px]">+ clean<br/>- action is detached from the level</p>
               </div>
               <div class="sltp-card flex-1 min-w-0 flex flex-col gap-[16px] h-[740px] items-center justify-center bg-[#121212] rounded-[24px]">
                 <div class="flex flex-col gap-[8px] h-[85px] items-center text-center px-[16px] w-full">
                   <p class="${CARD_TITLE} w-full">Hybrid</p>
-                  <p class="${CARD_DESC} w-full">Действия в панеле, а на графике только изменение значений.</p>
+                  <p class="${CARD_DESC} w-full">Actions in the panel; only value changes on the chart.</p>
                 </div>
                 <div class="h-[549px] w-[253px]">
                   <img src="/assets/cases/sltp/hybrid-img.png" alt="Hybrid" class="w-full h-full object-contain block" />
                 </div>
-                <p class="${CARD_FOOTER} h-[55px] w-[228px]">+ разделяет управление уровнем и позицией<br/>− требует сложной state-логики</p>
+                <p class="${CARD_FOOTER} h-[55px] w-[228px]">+ separates level and position controls<br/>- requires complex state logic</p>
               </div>
               <div class="sltp-card flex-1 min-w-0 flex flex-col gap-[16px] h-[740px] items-center justify-center bg-[#121212] rounded-[24px]">
                 <div class="flex flex-col gap-[8px] h-[85px] items-center text-center px-[16px] w-full">
                   <p class="${CARD_TITLE} w-full">Movable Hybrid</p>
-                  <p class="${CARD_DESC} w-full">Гибридный вариант с подвижной панелью.</p>
+                  <p class="${CARD_DESC} w-full">A hybrid option with a movable panel.</p>
                 </div>
                 <div class="h-[549px] w-[253px]">
                   <img src="/assets/cases/sltp/movable-hybrid-img.png" alt="Movable Hybrid" class="w-full h-full object-contain block" />
                 </div>
-                <p class="${CARD_FOOTER} h-[55px] w-[228px]">+ гибкость<br/>− лишняя сложность</p>
+                <p class="${CARD_FOOTER} h-[55px] w-[228px]">+ flexible<br/>- extra complexity</p>
               </div>
             </div>
             <div class="flex items-center justify-end px-[24px] w-full">
-              <span class="text-[14px] leading-[15px] font-normal italic tracking-[0.14px] text-[rgba(179,189,210,0.5)] [font-family:var(--font-case)]">Сырые прототипы для защиты каждой из идей</span>
+              <span class="text-[14px] leading-[15px] font-normal italic tracking-[0.14px] text-[rgba(179,189,210,0.5)] [font-family:var(--font-case)]">Raw prototypes used to defend each idea</span>
             </div>
           </div>
         </div>
@@ -1122,22 +1122,22 @@ function generateSLTPLongread() {
           <span class="${LABEL}">Final interaction model</span>
           <div class="flex flex-col gap-[32px] flex-1 min-w-0">
             <div class="${BODY} gap-[32px]">
-              <p class="${EMPH}">После обсуждений с командой, коридорный исследований выбором стали два варианта: inline-only and hybrid</p>
+              <p class="${EMPH}">After team discussions and hallway testing, two options became the finalists: inline-only and hybrid</p>
               <div class="flex flex-col gap-[16px]">
                 <span class="${SMALL_LABEL}">Final decision:</span>
-                <p class="${TEXT}">В итоге выбрали Hybrid, потому что он лучше разделял управление позицией и управление конкретным уровнем.</p>
+                <p class="${TEXT}">In the end, we chose Hybrid because it better separated position management from control of a specific level.</p>
               </div>
-              <p class="${NOTE_MUTED}">*Оба финальных варианта уже закрывали базовые действия. Разница была не в наличии функций, а в том, насколько логично они были организованы.<br/>+ были проведены количественные исследования <a href="https://www.figma.com/design/p4Yp3a3PqZgo0xNenaFWQA/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF-SL_TP-%D0%B4%D0%BB%D1%8F-%D0%B8%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F?node-id=0-1" target="_blank" rel="noopener noreferrer" class="underline">с прототипами</a> на реальных пользователях целевых стран (600 человек)</p>
+              <p class="${NOTE_MUTED}">*Both final options already covered the core actions. The difference was not in feature coverage, but in how logically they were organized.<br/>+ Quantitative research was conducted <a href="https://www.figma.com/design/p4Yp3a3PqZgo0xNenaFWQA/%D0%9F%D1%80%D0%BE%D1%82%D0%BE%D1%82%D0%B8%D0%BF-SL_TP-%D0%B4%D0%BB%D1%8F-%D0%B8%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F?node-id=0-1" target="_blank" rel="noopener noreferrer" class="underline">with prototypes</a> on real users from the target countries (600 people)</p>
             </div>
             <div class="w-[399px] h-[802px] overflow-hidden rounded-[24px] bg-black">
               <video src="/assets/cases/sltp/FinalDesision_Vid.mov" autoplay loop muted playsinline class="w-full h-full object-cover block"></video>
             </div>
             <div class="${BODY} gap-[8px]">
-              <span class="${SMALL_LABEL}">Логика разделения:</span>
+              <span class="${SMALL_LABEL}">Separation logic:</span>
               <div class="${TEXT}">
-                <p class="mb-[8px]"><span class="${EMPH}">Редактирование и удаление конкретного SL/TP</span> — через линии на графике.</p>
-                <p class="mb-[8px]"><span class="${EMPH}">Добавление SL/TP</span> на позицию и закрытие позиции — в панели управления.</p>
-                <p><span class="${EMPH}">Точные настройки</span> — через шторку.</p>
+                <p class="mb-[8px]"><span class="${EMPH}">Editing and deleting a specific SL/TP</span> — through lines on the chart.</p>
+                <p class="mb-[8px]"><span class="${EMPH}">Adding SL/TP</span> to a position and closing the position — in the control panel.</p>
+                <p><span class="${EMPH}">Precise settings</span> — through the bottom sheet.</p>
               </div>
             </div>
           </div>
@@ -1151,14 +1151,14 @@ function generateSLTPLongread() {
             <div class="flex flex-col gap-[32px] w-full">
               <div class="${BODY} gap-[14px]">
                 <p class="${BET_TITLE}">1/ Dual flow</p>
-                <p class="${TEXT}"><span class="${EMPH}">Быстрые действия</span> — на графике.<br/><span class="${EMPH}">Точные настройки</span> — в шторке.</p>
-                <p class="${TEXT}">Точная настройка через шторку не может быть запасным входом. Она должна быть частью flow. И если она становится полноценной частью сценария, её нужно было усилить.</p>
+                <p class="${TEXT}"><span class="${EMPH}">Quick actions</span> — on the chart.<br/><span class="${EMPH}">Precise settings</span> — in the bottom sheet.</p>
+                <p class="${TEXT}">Precise setup through the bottom sheet cannot be a backup entry point. It has to be part of the flow. And if it becomes a full part of the scenario, it needs to be strengthened.</p>
               </div>
               <div class="flex flex-col gap-[24px] w-full">
                 <div class="w-[570px] h-[398px]">
                   <img src="/assets/cases/sltp/ui-fixes-1.png" alt="UI fixes" class="w-full h-full object-contain block" />
                 </div>
-                <p class="${TEXT}">Также были точечные UI фиксы</p>
+                <p class="${TEXT}">There were also targeted UI fixes</p>
                 <div class="w-[570px] h-[394px] rounded-[24px] overflow-hidden">
                   <img src="/assets/cases/sltp/ui-fixes-2.png" alt="UI fixes 2" class="w-full h-full object-contain rounded-[24px] block" />
                 </div>
@@ -1168,22 +1168,22 @@ function generateSLTPLongread() {
             <div class="flex flex-col gap-[32px] w-full">
               <div class="${BODY} gap-[14px]">
                 <p class="${BET_TITLE}">2/ Visibility logic</p>
-                <p class="${TEXT}">Вкл/выкл отображения SL/TP планировалось только в Chart settings.</p>
+                <p class="${TEXT}">Turning SL/TP visibility on and off was planned only in Chart settings.</p>
               </div>
               <div class="w-[305px] h-[246px]">
                 <img src="/assets/cases/sltp/visibility-settings.png" alt="Visibility settings" class="w-full h-full object-contain block" />
               </div>
-              <p class="${TEXT} w-[600px]">Но ранее сделанный инструмент Рисования на графике — уже мог скрывать позиции на графике.</p>
+              <p class="${TEXT} w-[600px]">But the previously built Drawing tool on the chart could already hide positions on the chart.</p>
               <div class="${BODY} gap-[8px]">
-                <span class="${SMALL_LABEL}">Конфликт:</span>
-                <p class="${TEXT}">SL/TP скрыты из шторки инструментов рисования, а toggle в Chart settings включён.</p>
+                <span class="${SMALL_LABEL}">Conflict:</span>
+                <p class="${TEXT}">SL/TP is hidden from the drawing tools sheet, while the toggle in Chart settings is on.</p>
               </div>
               <div class="${BODY} gap-[8px]">
-                <p class="${BET_TITLE}">Решение: развести роли</p>
+                <p class="${BET_TITLE}">Solution: separate the roles</p>
                 <div class="${TEXT}">
-                  <p class="mb-0"><span class="${EMPH}">Chart settings</span> — постоянная видимость.</p>
-                  <p class="mb-0"><span class="${EMPH}">Drawing tools</span> — временное скрытие.</p>
-                  <p>UI объясняет активное скрытие.</p>
+                  <p class="mb-0"><span class="${EMPH}">Chart settings</span> — persistent visibility.</p>
+                  <p class="mb-0"><span class="${EMPH}">Drawing tools</span> — temporary hiding.</p>
+                  <p>The UI explains the active hidden state.</p>
                 </div>
               </div>
               <div class="w-[569px] h-[607px] rounded-[24px] overflow-hidden">
@@ -1194,7 +1194,7 @@ function generateSLTPLongread() {
             <div class="flex flex-col gap-[32px] w-full">
               <div class="${BODY} gap-[14px]">
                 <p class="${BET_TITLE}">3/ Small screens</p>
-                <p class="${TEXT}">Значительная часть пользователей работала с маленьких и не самых новых телефонов.<br/>Поэтому line controls проектировались отдельно для тесного пространства.</p>
+                <p class="${TEXT}">A significant share of users worked from small and not very new phones.<br/>So line controls were designed separately for tight spaces.</p>
               </div>
               <div class="flex flex-col gap-[32px] w-full">
                 <div class="w-full aspect-[1984/1374] rounded-[16px] overflow-hidden">
@@ -1214,7 +1214,7 @@ function generateSLTPLongread() {
           <div class="${ROW}">
             <span class="${LABEL}">State explosion</span>
             <div class="${BODY} gap-[32px]">
-              <p class="${EMPH}">Количество состояний и переходов быстро росло, поэтому часть работы ушла в проектирование правил поведения системы.</p>
+              <p class="${EMPH}">The number of states and transitions grew quickly, so part of the work shifted into designing the system behavior rules.</p>
               <div class="grid grid-cols-2 gap-[16px] w-full">
                 <div class="flex flex-col gap-[8px]">
                   <p class="${GRID_TITLE}">Calculation logic</p>
@@ -1262,8 +1262,8 @@ function generateSLTPLongread() {
         <div class="${ROW}">
           <span class="${LABEL}">Design System</span>
           <div class="${BODY} gap-[24px]">
-            <p class="${EMPH}">Потребовались новые системные компоненты</p>
-            <p class="${TEXT}">Все компоненты я проработала на очень хорошем уровне детализации с учетом будущих кейсов использования</p>
+            <p class="${EMPH}">New system components were needed</p>
+            <p class="${TEXT}">I worked through all components at a strong level of detail, taking future use cases into account</p>
             <a href="https://www.figma.com/design/gzd7rk7vdzarXyDEUDzVGf/SL_TP?node-id=40000056-132983" target="_blank" rel="noopener noreferrer" class="${LINK}">Figma</a>
             <div class="${LIST_MUTED}">
               <p>Lego-Field</p>
@@ -1280,11 +1280,11 @@ function generateSLTPLongread() {
           <div class="${ROW}">
             <span class="${LABEL}">Outcome</span>
             <div class="${BODY} gap-[16px]">
-              <p class="${EMPH}">В результате я не просто добавила SL/TP на график, а собрала устойчивую модель управления позицией:</p>
+              <p class="${EMPH}">As a result, I did not just add SL/TP to the chart; I assembled a stable model for position management:</p>
               <div class="${TEXT}">
-                <p class="mb-0">С <span class="${EMPH}">быстрыми действиями</span> на графике,</p>
-                <p class="mb-0"><span class="${EMPH}">Точной настройкой</span> через шторку</p>
-                <p><span class="${EMPH}">Понятной логикой поведения</span> в сложных сценариях.</p>
+                <p class="mb-0">With <span class="${EMPH}">quick actions</span> on the chart,</p>
+                <p class="mb-0"><span class="${EMPH}">precise setup</span> through the bottom sheet</p>
+                <p><span class="${EMPH}">and clear behavior logic</span> for complex scenarios.</p>
               </div>
             </div>
           </div>
@@ -1331,26 +1331,26 @@ function generateKelpieLongread() {
           <span class="${LABEL}">Context</span>
           <div class="${BODY} gap-[28px]">
             <div class="${HEADLINE} w-full max-w-[600px]">
-              <p class="mb-0">Как за 4 недели превратить хаотичный набор сложного функционала в понятную, масштабируемую AI-платформу, готовую к запуску на пользователей.</p>
+              <p class="mb-0">How to turn a chaotic set of complex functionality into a clear, scalable AI platform ready for user launch in 4 weeks.</p>
               <p class="mb-0">&nbsp;</p>
-              <p>+ получить оффер на роль Product Owner / Design Lead.</p>
+              <p>+ receive an offer for the Product Owner / Design Lead role.</p>
             </div>
             <div class="flex flex-col gap-[16px]">
               <div class="flex items-center gap-[8px] ${DETAIL_LABEL}">
-                <span class="font-bold">Роль</span>
+                <span class="font-bold">Role</span>
                 <span class="${DETAIL_VALUE}">Lead Product Designer</span>
               </div>
               <div class="flex items-center gap-[8px] ${DETAIL_LABEL}">
-                <span class="font-bold capitalize">Фокус</span>
-                <span class="${DETAIL_VALUE}">продуктовая архитектура, UX-логика, MVP, дизайн-система</span>
+                <span class="font-bold capitalize">Focus</span>
+                <span class="${DETAIL_VALUE}">product architecture, UX logic, MVP, design system</span>
               </div>
               <div class="flex items-center gap-[8px] ${DETAIL_LABEL}">
-                <span class="font-bold capitalize">Срок</span>
-                <span class="${DETAIL_VALUE}">4 недели</span>
+                <span class="font-bold capitalize">Timeline</span>
+                <span class="${DETAIL_VALUE}">4 weeks</span>
               </div>
               <div class="flex items-start gap-[8px] ${DETAIL_LABEL}">
-                <span class="font-bold capitalize shrink-0">Продукт:</span>
-                <span class="${DETAIL_VALUE}">Kelpie — AI-augmented workplace: рабочая среда, где люди, документы, чаты, workflows, события и AI-агенты связаны в единую систему работы.</span>
+                <span class="font-bold capitalize shrink-0">Product:</span>
+                <span class="${DETAIL_VALUE}">Kelpie — an AI-augmented workplace: a work environment where people, documents, chats, workflows, events, and AI agents are connected into one working system.</span>
               </div>
             </div>
           </div>
@@ -1362,8 +1362,8 @@ function generateKelpieLongread() {
             <span class="${LABEL}">Problem</span>
             <div class="${BODY}">
               <p class="${TEXT}">
-                <span>Клиент пришёл с запросом на быстрый UX/UI-polish перед запуском.<br/>Еще до входа стало понятно: </span>
-                <span class="${EMPH}">проблема была не в визуале.</span>
+                <span>The client came with a request for a quick UX/UI polish before launch.<br/>Even before fully stepping in, it became clear: </span>
+                <span class="${EMPH}">the problem was not visual.</span>
               </p>
             </div>
           </div>
@@ -1371,24 +1371,24 @@ function generateKelpieLongread() {
             <div class="flex items-center justify-center w-full h-[530px] overflow-hidden rounded-[24px] bg-black">
               <img src="/assets/cases/kelpie/longread/staging_img.png" alt="" class="w-full h-full object-contain block" />
             </div>
-            <p class="${CAPTION} w-full text-center">состояние продукта, которое было на моменте моего подключения к работе</p>
+            <p class="${CAPTION} w-full text-center">the product state at the moment I joined the work</p>
           </div>
           <div class="${BODY_INSET}">
             <div class="${BODY} gap-[16px]">
               <p class="${LIST_MUTED}">
-                <span class="font-normal">В системе уже были наброски </span>AI-assistant, agents, workflows, chats, files, совместный редактор документов, events и admin-зоны, но <span class="${EMPH}">ни один из разделов не был логически проработан и между ними не было ясной навигационной модели</span>:
+                <span class="font-normal">The system already had drafts of </span>AI-assistant, agents, workflows, chats, files, a collaborative document editor, events, and admin areas, but <span class="${EMPH}">none of the sections had been logically worked through, and there was no clear navigation model between them</span>:
               </p>
-              <p class="${LIST_MUTED}">Фигмы не было, все собиралось сразу в код.</p>
-              <p class="${TEXT}">Продукт <span class="${EMPH}">не читался как единая рабочая среда</span>.</p>
+              <p class="${LIST_MUTED}">There was no Figma; everything was being assembled directly in code.</p>
+              <p class="${TEXT}">The product <span class="${EMPH}">did not read as a unified work environment</span>.</p>
               <div class="${LIST_MUTED}">
-                <p class="mb-0 ${EMPH}">Было не понятно:</p>
+                <p class="mb-0 ${EMPH}">It was unclear:</p>
                 <ul class="pl-[27px] list-disc mt-[8px]">
-                  <li>где начинается работа;</li>
-                  <li>чем AI Assistant отличается от agents и workflows;</li>
-                  <li>где запускать процесс;</li>
-                  <li>где следить за выполнением;</li>
-                  <li>где появляются результаты;</li>
-                  <li>как в работу включаются коллеги и AI.</li>
+                  <li>where work starts;</li>
+                  <li>how AI Assistant differs from agents and workflows;</li>
+                  <li>where to start a process;</li>
+                  <li>where to monitor execution;</li>
+                  <li>where results appear;</li>
+                  <li>how colleagues and AI enter the work.</li>
                 </ul>
               </div>
             </div>
@@ -1400,25 +1400,25 @@ function generateKelpieLongread() {
           <div class="${ROW}">
             <span class="${LABEL}">Deep dive</span>
             <div class="${BODY} gap-[32px]">
-              <p class="${TEXT}">Быстро стало ясно: если сразу идти в UI, мы просто красиво оформим хаос. Поэтому несмотря на острую нехватку времени настояла на моем глубокогом погружении в текущую систему и продукт.</p>
+              <p class="${TEXT}">It quickly became clear: if we went straight into UI, we would simply make the chaos look nicer. So despite the severe time pressure, I insisted on a deep dive into the current system and product.</p>
               <div class="${TEXT}">
-                <p class="mb-0">Несколько дней я <span class="${EMPH}">параллельно разбирала GitHub, staging, текущие фичи, backend-ограничения и AI-assisted разбор кода.</span></p>
+                <p class="mb-0">For several days, I <span class="${EMPH}">worked through GitHub, staging, current features, backend constraints, and AI-assisted code analysis in parallel.</span></p>
                 <p class="mb-0">&nbsp;</p>
-                <p class="mb-0"><span class="${EMPH}">Декомпозировала платформу на ключевые сущности</span> — AI Assistant, agents, workflows, events, workspace, chats, Beach, Files, artifacts, settings — и <span class="${EMPH}">собирала сырые карты в Figma, чтобы увидеть связи между разделами, сценариями и состояниями</span>.</p>
+                <p class="mb-0"><span class="${EMPH}">I decomposed the platform into key entities</span> — AI Assistant, agents, workflows, events, workspace, chats, Beach, Files, artifacts, settings — and <span class="${EMPH}">assembled raw maps in Figma to see the connections between sections, scenarios, and states</span>.</p>
                 <p class="mb-0">&nbsp;</p>
-                <p>На непотнятных участках <span class="${EMPH}">собирала HTML прототипы</span> через нейронку, чтобы хоть как-то <span class="${EMPH}">разобрать заложенную логику</span>.</p>
+                <p>In unclear areas, <span class="${EMPH}">I assembled HTML prototypes</span> with AI, just to somehow <span class="${EMPH}">unpack the embedded logic</span>.</p>
               </div>
               <div class="flex justify-center w-full">
                 <img src="/assets/cases/kelpie/longread/giphy.gif" alt="" class="size-[279px] object-cover" />
               </div>
-              <p class="${EMPH}">Это было погружение в работающий хаос и только после этого стало возможно проектировать интерфейс не как набор экранов, а как рабочую архитектуру продукта.</p>
+              <p class="${EMPH}">It was an immersion into working chaos, and only after that did it become possible to design the interface not as a set of screens, but as the product's working architecture.</p>
             </div>
           </div>
           <div class="flex flex-col gap-[12px] items-start py-[24px] w-full">
             <div class="flex items-center justify-center w-full">
               <img src="/assets/cases/kelpie/longread/deepdive_img.png" alt="" class="w-[1119px] max-w-full h-auto rounded-[16px] object-contain block bg-black" />
             </div>
-            <p class="${CAPTION} w-full text-center">Кусочки ресерча</p>
+            <p class="${CAPTION} w-full text-center">Research fragments</p>
           </div>
         </div>
 
@@ -1427,13 +1427,13 @@ function generateKelpieLongread() {
           <span class="${LABEL}">REFRAMING THE TASK</span>
           <div class="${BODY} gap-[16px]">
             <div class="${TEXT}">
-              <p class="mb-0"><span class="${EMPH}">Было:</span> “Быстро отполировать экраны перед запуском.”</p>
-              <p><span class="${EMPH}">Стало:</span> “Собрать рабочую модель AI-офиса — и сделать так, чтобы интерфейс её выражал.”</p>
+              <p class="mb-0"><span class="${EMPH}">Before:</span> “Quickly polish the screens before launch.”</p>
+              <p><span class="${EMPH}">After:</span> “Build the working model of an AI office — and make the interface express it.”</p>
             </div>
             <div class="${LIST_MUTED}">
-              <p class="mb-0">Перед визуальным слоем я разложила продукт на ключевые сущности: <span class="font-bold text-[#b3bdd2]">AI Assistant · Agents · Workflows · Events · Workspace · Chats · Beach / Files · Artifacts · Admin settings</span></p>
+              <p class="mb-0">Before the visual layer, I broke the product down into key entities: <span class="font-bold text-[#b3bdd2]">AI Assistant · Agents · Workflows · Events · Workspace · Chats · Beach / Files · Artifacts · Admin settings</span></p>
               <p class="mb-0">&nbsp;</p>
-              <p>Дальше я <span class="${EMPH}">проверяла не отдельные экраны, а связи между ними</span>:<br/>как пользователь переходит от запроса к AI → к запуску workflow → к мониторингу → к результату → к совместной работе.</p>
+              <p>Then I <span class="${EMPH}">tested not individual screens, but the links between them</span>:<br/>how the user moves from a request to AI -> to launching a workflow -> to monitoring -> to a result -> to collaboration.</p>
             </div>
           </div>
         </div>
@@ -1443,13 +1443,13 @@ function generateKelpieLongread() {
           <div class="${ROW}">
             <span class="${LABEL}">Scope/delivery</span>
             <div class="${BODY} gap-[40px]">
-              <p class="${TEXT}"><span class="${EMPH}">Объём MVP оказался ближе к зрелому продукту, чем к быстрому launch package:</span> почти каждый модуль требовал архитектурного решения, состояний и детализации.</p>
-              <p class="${TEXT}">Был необходим второй дизайнер для делегирования вторичных сценариев.</p>
+              <p class="${TEXT}"><span class="${EMPH}">The MVP scope turned out to be closer to a mature product than to a quick launch package:</span> almost every module required an architectural decision, states, and detailed work.</p>
+              <p class="${TEXT}">A second designer was needed to delegate secondary scenarios.</p>
               <p class="${LIST_MUTED}">
-                <span class="font-bold text-[#b3bdd2]">Мой фокус: </span>
-                <span class="font-normal text-[rgba(141,151,171,0.8)]">core architecture, роли модулей, ключевые сценарии и продуктовая модель.</span><br/>
-                <span class="font-bold text-[#b3bdd2]">Фокус второго дизайнера: </span>
-                <span class="font-normal text-[rgba(141,151,171,0.8)]">вторичные экраны, состояния, UI-polish, детализация компонентов и поддержка фреймов.</span>
+                <span class="font-bold text-[#b3bdd2]">My focus: </span>
+                <span class="font-normal text-[rgba(141,151,171,0.8)]">core architecture, module roles, key scenarios, and the product model.</span><br/>
+                <span class="font-bold text-[#b3bdd2]">Second designer's focus: </span>
+                <span class="font-normal text-[rgba(141,151,171,0.8)]">secondary screens, states, UI polish, component detailing, and frame support.</span>
               </p>
             </div>
           </div>
@@ -1465,34 +1465,34 @@ function generateKelpieLongread() {
 
             <div class="flex flex-col gap-[32px] w-full">
               <div class="${BODY} gap-[24px]">
-                <p class="${BET_TITLE}">1/ Cжала платформу до 4 рабочих слоёв</p>
-                <p class="${TEXT}">Вместо длинного списка разделов я собрала Kelpie как AI-офис с четырьмя понятными слоями:</p>
+                <p class="${BET_TITLE}">1/ Compressed the platform into 4 working layers</p>
+                <p class="${TEXT}">Instead of a long list of sections, I assembled Kelpie as an AI office with four understandable layers:</p>
                 <ol class="pl-[27px] list-decimal ${LIST_MUTED}">
-                  <li class="mb-[8px]"><span class="font-bold text-[#b3bdd2]">Workflow Library</span><br/>Что система и AI-агенты умеют делать.</li>
-                  <li class="mb-[8px]"><span class="font-bold text-[#b3bdd2]">Command Centre</span><br/>Что происходит сейчас: запущенные процессы, события, approvals, ошибки и действия.</li>
-                  <li class="mb-[8px]"><span class="font-bold text-[#b3bdd2]">Beach / Files</span><br/>Где живут документы, материалы, артефакты и результаты.</li>
-                  <li><span class="font-bold text-[#b3bdd2]">Chats / Collaboration</span><br/>Где люди и AI взаимодействуют вокруг работы.</li>
+                  <li class="mb-[8px]"><span class="font-bold text-[#b3bdd2]">Workflow Library</span><br/>What the system and AI agents can do.</li>
+                  <li class="mb-[8px]"><span class="font-bold text-[#b3bdd2]">Command Centre</span><br/>What is happening now: running processes, events, approvals, errors, and actions.</li>
+                  <li class="mb-[8px]"><span class="font-bold text-[#b3bdd2]">Beach / Files</span><br/>Where documents, materials, artifacts, and results live.</li>
+                  <li><span class="font-bold text-[#b3bdd2]">Chats / Collaboration</span><br/>Where people and AI interact around work.</li>
                 </ol>
               </div>
               <div class="w-full max-w-[926px] overflow-hidden rounded-[14px]">
                 <img src="/assets/cases/kelpie/longread/layers_img.png" alt="" class="w-full h-auto object-contain block bg-black" />
               </div>
-              <p class="${EMPH} w-[600px]">Это позволило не упростить продукт искусственно, а сделать его читаемым.</p>
+              <p class="${EMPH} w-[600px]">This made the product readable without artificially simplifying it.</p>
             </div>
 
             <div class="flex flex-col gap-[32px] w-full">
               <div class="${BODY} gap-[24px]">
-                <p class="${BET_TITLE}">2/ Ввела функциональную онтологию продукта</p>
-                <p class="${TEXT}">Каждый экран я проверяла через пять режимов работы пользователя:</p>
+                <p class="${BET_TITLE}">2/ Introduced a functional ontology for the product</p>
+                <p class="${TEXT}">I checked every screen through five user working modes:</p>
                 <p class="${LIST_MUTED}">
-                  <span class="${EMPH}">Discovery</span> — найти, что умеет система.<br/>
-                  <span class="${EMPH}">Run</span> — запустить или продолжить работу.<br/>
-                  <span class="${EMPH}">Monitoring</span> — видеть процессы, статусы и события.<br/>
-                  <span class="${EMPH}">Collaboration</span> — взаимодействовать с людьми и AI.<br/>
-                  <span class="${EMPH}">Outputs</span> — находить документы, артефакты и результаты.
+                  <span class="${EMPH}">Discovery</span> — find what the system can do.<br/>
+                  <span class="${EMPH}">Run</span> — start or continue work.<br/>
+                  <span class="${EMPH}">Monitoring</span> — see processes, statuses, and events.<br/>
+                  <span class="${EMPH}">Collaboration</span> — interact with people and AI.<br/>
+                  <span class="${EMPH}">Outputs</span> — find documents, artifacts, and results.
                 </p>
               </div>
-              <p class="${EMPH} w-[600px]">Пользователь сейчас ищет, запускает, наблюдает, взаимодействует или работает с результатом?</p>
+              <p class="${EMPH} w-[600px]">Is the user currently discovering, running, monitoring, collaborating, or working with an output?</p>
               <div class="w-full max-w-[730px] overflow-hidden rounded-[16px]">
                 <img src="/assets/cases/kelpie/longread/ontology_img.png" alt="" class="w-full h-auto object-contain block bg-black" />
               </div>
@@ -1500,14 +1500,14 @@ function generateKelpieLongread() {
 
             <div class="flex flex-col gap-[32px] w-full overflow-visible">
               <div class="${BODY} gap-[24px]">
-                <p class="${BET_TITLE}">3/ Навигация под ограничением: Widgets / Sections</p>
-                <p class="${TEXT}"><span class="${EMPH}">Строгое ограничение от заказчика: </span>ни в коем случае не делать типичный SaaS sidebar в качестве меню и навигации.</p>
+                <p class="${BET_TITLE}">3/ Navigation under constraint: Widgets / Sections</p>
+                <p class="${TEXT}"><span class="${EMPH}">A strict client constraint: </span>under no circumstances should we use a typical SaaS sidebar as the menu and navigation.</p>
                 <div class="${TEXT}">
-                  <p class="mb-[8px]">Из этого появилась <span class="${EMPH}">мультирежимность.</span></p>
-                  <p class="mb-[8px]"><span class="${EMPH}">Разделение на режимы Widgets / Sections</span> стали способом разделить обзор и глубокую работу:</p>
+                  <p class="mb-[8px]">This led to <span class="${EMPH}">multi-modality.</span></p>
+                  <p class="mb-[8px]"><span class="${EMPH}">The split into Widgets / Sections modes</span> became a way to separate overview from deep work:</p>
                   <ul class="pl-[27px] list-disc ${LIST_MUTED}">
-                    <li>Widgets показывают жизнь системы</li>
-                    <li>Sections дают доступ к полноценным рабочим зонам.</li>
+                    <li>Widgets show the life of the system</li>
+                    <li>Sections give access to full working areas.</li>
                   </ul>
                 </div>
               </div>
@@ -1515,37 +1515,37 @@ function generateKelpieLongread() {
                 <video src="/assets/cases/kelpie/longread/widjetsSections_vid.mov" autoplay loop muted playsinline class="absolute inset-0 size-full object-cover block"></video>
               </div>
               <div class="${BODY}">
-                <p class="${TEXT}">В дальнейших планах было попробовать <span class="${EMPH}">спроектировать экран Widgets в качестве некого меню навигации</span>, анализа и работы с платформой - чтобы <span class="${EMPH}">из одного экрана воспроизводить всю работу по платформе.</span></p>
+                <p class="${TEXT}">The next plan was to try <span class="${EMPH}">designing the Widgets screen as a kind of navigation menu</span>, analysis layer, and working surface for the platform - so that <span class="${EMPH}">all platform work could be reproduced from a single screen.</span></p>
               </div>
             </div>
 
             <div class="flex flex-col gap-[32px] w-full">
               <div class="${BODY} gap-[16px]">
-                <p class="${BET_TITLE}">4/ Сделала Command Centre слоем управления работой</p>
-                <p class="${TEXT}">Он связал три уровня:</p>
+                <p class="${BET_TITLE}">4/ Turned Command Centre into the work management layer</p>
+                <p class="${TEXT}">It connected three levels:</p>
                 <ol class="pl-[27px] list-decimal ${TEXT}">
-                  <li class="mb-[16px]"><span class="${EMPH}">Events Feed</span><br/>События со всей платформы: prompts, AI responses, workflow actions, approvals, failures, chats, artifacts.</li>
-                  <li class="mb-[16px]"><span class="${EMPH}">Workspace</span><br/>Погружение в конкретную работу: chat, logs, details, artifacts, execution.</li>
-                  <li><span class="${EMPH}">Side Panel</span><br/>Быстрый доступ к текущей активности из любой точки интерфейса.</li>
+                  <li class="mb-[16px]"><span class="${EMPH}">Events Feed</span><br/>Events from across the platform: prompts, AI responses, workflow actions, approvals, failures, chats, artifacts.</li>
+                  <li class="mb-[16px]"><span class="${EMPH}">Workspace</span><br/>Deep dive into specific work: chat, logs, details, artifacts, execution.</li>
+                  <li><span class="${EMPH}">Side Panel</span><br/>Quick access to current activity from anywhere in the interface.</li>
                 </ol>
-                <p class="${TEXT}"><span class="${EMPH}">Важные события стали actionable:</span><br/>approve, reject, retry, open workspace, view logs, show chat, download artifacts.</p>
+                <p class="${TEXT}"><span class="${EMPH}">Important events became actionable:</span><br/>approve, reject, retry, open workspace, view logs, show chat, download artifacts.</p>
               </div>
               <div class="relative -ml-[326px] h-[908px] w-[1269px] shrink-0 overflow-hidden rounded-[14px]">
                 <img src="/assets/cases/kelpie/longread/commandcentre_img.png" alt="" class="size-full object-contain block bg-black" />
               </div>
-              <p class="${EMPH} w-[600px]">Я перевела технический шум в управляемый рабочий слой, где пользователь понимает, что происходит, где нужен его вклад и куда перейти дальше.</p>
+              <p class="${EMPH} w-[600px]">I turned technical noise into a manageable work layer where the user understands what is happening, where their input is needed, and where to go next.</p>
             </div>
 
             <div class="flex flex-col gap-[32px] w-full">
               <div class="${BODY} gap-[24px]">
-                <p class="${BET_TITLE}">5/ Экран Welcome стал легким входом в сложный продукт</p>
-                <p class="${TEXT}">Первый экран не должен был сразу обрушивать на пользователя всю сложность AI-платформы — <span class="${EMPH}">поэтому Welcome стал спокойным первым слоем.</span></p>
+                <p class="${BET_TITLE}">5/ The Welcome screen became a light entry into a complex product</p>
+                <p class="${TEXT}">The first screen should not immediately drop the full complexity of the AI platform onto the user — <span class="${EMPH}">so Welcome became a calm first layer.</span></p>
                 <p class="${TEXT}">
-                  <span class="font-normal text-[rgba(141,151,171,0.8)]">Cначала</span> — простой вход через assistant;<br/>
-                  <span class="font-normal text-[rgba(141,151,171,0.8)]">Дальше</span> — раскрытие widgets и sections;<br/>
-                  <span class="font-normal text-[rgba(141,151,171,0.8)]">Затем </span>— переход в Command Centre, Workflow Library, Beach, Chats и Files.
+                  <span class="font-normal text-[rgba(141,151,171,0.8)]">First</span> — a simple entry through the assistant;<br/>
+                  <span class="font-normal text-[rgba(141,151,171,0.8)]">Then</span> — revealing widgets and sections;<br/>
+                  <span class="font-normal text-[rgba(141,151,171,0.8)]">After that </span>— moving into Command Centre, Workflow Library, Beach, Chats, and Files.
                 </p>
-                <p class="${TEXT}">Это не было “идеальным” решением.<br/>Это <span class="${EMPH}">MVP-компромисс</span> для продаж и первых пользователей: сначала снизить тревожность и когнитивную нагрузку, потом постепенно раскрывать платформу.</p>
+                <p class="${TEXT}">This was not an “ideal” solution.<br/>It was an <span class="${EMPH}">MVP compromise</span> for sales and first users: first reduce anxiety and cognitive load, then gradually reveal the platform.</p>
               </div>
               <div class="relative -ml-[326px] h-[908px] w-[1269px] shrink-0 overflow-hidden rounded-[14px]">
                 <img src="/assets/cases/kelpie/longread/welcome_img.png" alt="" class="size-full object-contain block bg-black" />
@@ -1561,29 +1561,29 @@ function generateKelpieLongread() {
             <span class="${LABEL}">Results</span>
             <div class="${BODY} gap-[32px]">
               <div class="flex flex-col gap-[8px]">
-                <p class="${SUBLABEL}">Задача:</p>
-                <p class="${TEXT}">Подготовка <span class="${EMPH}">к запуску для 40 компаний</span> с целевым показателем 70% User Trust</p>
+                <p class="${SUBLABEL}">Task:</p>
+                <p class="${TEXT}">Preparation <span class="${EMPH}">for launch across 40 companies</span> with a target metric of 70% User Trust</p>
               </div>
-              <p class="${HEADLINE}">За 4 недели хаотичный staging превращен в архитектурно устойчивую платформу</p>
+              <p class="${HEADLINE}">In 4 weeks, chaotic staging was turned into an architecturally stable platform</p>
               <div class="flex flex-col gap-[8px]">
                 <p class="${SUBLABEL}">Scope:</p>
                 <div class="${TEXT}">
-                  <p class="mb-0">Реализовано и детально <span class="${EMPH}">проработано 8 ключевых модулей</span> системы (Command Centre, Library, Beach и др.).</p>
-                  <p class="mb-0">+ часть вспомогательных внеплановых разделов (calendar, mail, contact)</p>
+                  <p class="mb-0">Implemented and thoroughly <span class="${EMPH}">worked through 8 key modules</span> of the system (Command Centre, Library, Beach, and others).</p>
+                  <p class="mb-0">+ part of the auxiliary unplanned sections (calendar, mail, contact)</p>
                   <p class="mb-0">&nbsp;</p>
-                  <p class="${EMPH}">По итогу было заложено и проработано даже больше, чем могло реализоваться разработкой в срок запуска.</p>
+                  <p class="${EMPH}">In the end, more was laid down and worked through than development could implement by the launch deadline.</p>
                 </div>
               </div>
               <div class="flex flex-col gap-[12px]">
                 <p class="${SUBLABEL}">Market Validation:</p>
-                <p class="${EMPH}">По итогам запуска получила оффер на роль Product Owner / Design Lead.</p>
+                <p class="${EMPH}">After the launch, I received an offer for the Product Owner / Design Lead role.</p>
               </div>
             </div>
           </div>
           <button
             type="button"
             data-video-lightbox="/assets/cases/kelpie/longread/Final.mov"
-            aria-label="Увеличить видео Final"
+            aria-label="Open Final video"
             class="relative w-[1088px] max-w-full h-[775px] shrink-0 cursor-zoom-in overflow-hidden rounded-[24px] border-0 bg-black p-0 shadow-[0px_4px_27.5px_19px_rgba(0,0,0,0.25)]"
           >
             <video
